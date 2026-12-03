@@ -1,0 +1,16 @@
+build/
+work/
+node_modules/
+__pycache__/
+*.pyc
+*.sqlite3*
+*.bin
+assistant-settings.json
+.env*
+*.log
+release/*.exe
+release/*.zip
+*.inspect.ndjson
+*.format-notes.txt
+*.inspect.ndjson
+*.format-notes.txt

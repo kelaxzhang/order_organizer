@@ -1,0 +1,17 @@
+{
+  "name": "CFID 客户工作台",
+  "version": "1.4.0",
+  "build_id": "1.4.0-e5827caf21",
+  "source_sha256": "e5827caf2137f18e3a0fc11f45451eefa79077ac14678f2d32d049f8c8e5cf7e",
+  "python": "3.12.16",
+  "packages": {
+    "openpyxl": "3.1.5",
+    "et_xmlfile": "2.0.0"
+  },
+  "platform": "windows-x64",
+  "personal_data_bundled": false,
+  "installer": "CFID客户工作台-安装包-v1.4.0.exe",
+  "installer_sha256": "dee94c4afde73d45f18f2c7c2aa8a1f1bf62207a8842e5171974e6fc4c1572de",
+  "installer_bytes": 13040128,
+  "payload_files": 914
+}

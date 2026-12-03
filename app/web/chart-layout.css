@@ -1,0 +1,28 @@
+/* Chart geometry stays fixed while only the bar fill animates. */
+.dashboard-charts{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr)}
+.chart-panel{min-width:0}
+.rep-panel{container-type:inline-size}
+.rep-chart{gap:12px}
+.rep-chart button{grid-template-columns:minmax(0,10.5rem) minmax(0,1fr) 8rem;column-gap:20px;row-gap:8px;min-width:0;min-height:54px;padding:8px 0}
+.rep-chart button>.rep-label{grid-column:1;grid-row:1;min-width:0;font-size:14px;line-height:1.5;white-space:normal;overflow-wrap:anywhere}
+.rep-name{display:block}
+.rep-chart .rep-label small{display:block;margin:4px 0 0;font-size:12px;line-height:1.5}
+.rep-chart .rep-amount{grid-column:3;grid-row:1;font-size:13px;line-height:1.5;white-space:nowrap;justify-self:end;font-variant-numeric:tabular-nums}
+.rep-chart .rep-bar{grid-column:2;grid-row:1;width:100%;min-width:0;height:6px;overflow:hidden;align-self:center}
+.rep-chart .rep-bar i{width:100%;transform:scaleX(var(--rep-ratio,0));transform-origin:left center;transition:background-color 180ms ease;animation:rep-fill 520ms var(--ease) both}
+@keyframes rep-fill{from{transform:scaleX(0)}to{transform:scaleX(var(--rep-ratio,0))}}
+@media(max-width:1000px){.dashboard-charts{grid-template-columns:minmax(0,1fr)}}
+@container(max-width:26rem){
+ .rep-chart{gap:16px}
+ .rep-chart button{grid-template-columns:minmax(0,1fr) max-content;column-gap:16px;row-gap:10px}
+ .rep-chart .rep-amount{grid-column:2;grid-row:1}
+ .rep-chart .rep-bar{grid-column:1/-1;grid-row:2}
+}
+@supports not (container-type:inline-size){
+ @media(max-width:650px){
+  .rep-chart button{grid-template-columns:minmax(0,1fr) max-content;column-gap:16px;row-gap:10px}
+  .rep-chart .rep-amount{grid-column:2;grid-row:1}
+  .rep-chart .rep-bar{grid-column:1/-1;grid-row:2}
+ }
+}
+@media(prefers-reduced-motion:reduce){.rep-chart .rep-bar i{animation:none;transition:none}}
