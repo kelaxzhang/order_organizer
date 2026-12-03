@@ -46,3 +46,10 @@ python packaging/windows/build_installer.py
 Windows 正式资料默认保存在当前账户的 LocalAppData/CFIDWorkbench，API Key 使用 Windows 账户加密。仓库、演示页面和下载包均不含真实业务资料。原始文件保留，助手订单修改是可撤回的独立步骤。
 
 发布检查包含空白安装、内置运行环境自检、原生窗口五个页面与搜索、模拟文件重复导入保护、首都记录优先、追加与去重、暂扣及放行、助手演示还原、重置、来源引用和手机布局。浏览器预设回复用于展示交互，不能代表真实模型效果。
+
+## 客户余额演示更新
+
+
+[直接查看余额演示](https://kelaxzhang.github.io/order_organizer/?demo=balances)。新增5个客户的6个币种账户，含预付款、配对转账、重复凭证、待放行和金额缺失案例。页面内可下载配套对账Excel，或[下载最新模拟资料包](https://kelaxzhang.github.io/order_organizer/CFID-sample-data.zip)。
+
+本次扩展浏览器演示；原生Windows安装包保持上一发布版本。新增余额表尚未作为Windows导入格式。

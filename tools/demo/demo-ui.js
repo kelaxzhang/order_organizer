@@ -1,6 +1,6 @@
 'use strict';
 const demoRelease='https://github.com/kelaxzhang/order_organizer/releases/download/v1.4.0-showcase/';
-document.body.insertAdjacentHTML('afterbegin',`<div class="demo-bar"><span><strong>功能演示</strong> 79 笔虚构订单 · 助手使用预设场景</span><div><button id="demo-guide">演示指南</button><a href="${demoRelease}CFID-Windows-1.4.0.exe">Windows 下载</a><a href="${demoRelease}CFID-sample-data.zip">模拟数据</a><button id="demo-reset">重置演示</button></div></div>`);
+document.body.insertAdjacentHTML('afterbegin',`<div class="demo-bar"><span><strong>功能演示</strong> 79 笔虚构订单 · 助手使用预设场景</span><div><button id="demo-guide">演示指南</button><a href="${demoRelease}CFID-Windows-1.4.0.exe">Windows 下载</a><a href="https://kelaxzhang.github.io/order_organizer/CFID-sample-data.zip">模拟数据</a><button id="demo-reset">重置演示</button></div></div>`);
 document.getElementById('save-status').textContent='虚构数据 · 浏览器演示';
 assistantSettingsHtml=function(){return `<section><h3>预设演示助手</h3><p>此窗口使用虚构资料与预设回复，不调用在线模型，也不接收 API Key。</p><p>可以体验订单查询、证据来源、三个核对步骤及撤回；任意业务推理与真实文件处理请在 Windows 版连接自己的模型服务。</p><a class="outline-button" href="${demoRelease}CFID-Windows-1.4.0.exe">下载空白 Windows 版</a></section>`;};assistantBindSettings=function(){};
 const demoAssistantRender=assistantRender;assistantRender=function(){demoAssistantRender();document.getElementById('assistant-subtitle').textContent='预设演示 · 未连接在线模型';};
